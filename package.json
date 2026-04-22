@@ -1,0 +1,22 @@
+{
+  "name": "beauty-booking-system",
+  "version": "1.0.0",
+  "description": "A production-ready salon booking system for beauty and nail shops.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "beauty",
+    "salon",
+    "booking",
+    "appointments"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.2"
+  }
+}

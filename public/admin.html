@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIU Beauty Studio | 商家后台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="admin-body">
+    <main class="admin-shell">
+      <section id="loginView" class="card login-card">
+        <div class="section-heading">
+          <p class="eyebrow">Merchant Access</p>
+          <h1>商家后台登录</h1>
+        </div>
+        <form id="loginForm" class="booking-form compact-form">
+          <label>
+            账号
+            <input type="text" name="username" placeholder="默认：admin" required />
+          </label>
+          <label>
+            密码
+            <input type="password" name="password" placeholder="请输入后台密码" required />
+          </label>
+          <button class="primary-btn" type="submit">登录后台</button>
+          <p id="loginMessage" class="form-message"></p>
+        </form>
+      </section>
+
+      <section id="dashboardView" class="dashboard hidden">
+        <div class="dashboard-header">
+          <div>
+            <p class="eyebrow">Merchant Dashboard</p>
+            <h1>预约订单管理</h1>
+          </div>
+          <button id="logoutBtn" class="secondary-btn" type="button">退出登录</button>
+        </div>
+
+        <div class="stats-grid" id="statsGrid"></div>
+
+        <div class="card table-card">
+          <div class="section-heading row-between">
+            <div>
+              <p class="eyebrow">Orders</p>
+              <h2>全部订单</h2>
+            </div>
+            <button id="refreshBtn" class="secondary-btn" type="button">刷新列表</button>
+          </div>
+          <div id="ordersTable" class="orders-table"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+  </html>

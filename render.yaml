@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: beauty-booking-system
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SHOP_NAME
+        value: MIU Beauty Studio
+      - key: SHOP_PHONE
+        value: +86 138 0000 0000
+      - key: SHOP_WECHAT
+        value: miu-beauty
+      - key: STORAGE_DIR
+        value: /opt/render/project/src/storage
